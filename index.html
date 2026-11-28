@@ -373,14 +373,16 @@ function arr(v){ return Array.isArray(v) ? v : []; }
 
 function normalize(c){
   c = c && typeof c === "object" ? c : {};
-  var heMap = {}, k;
+  var heMap = {}, enMap = {}, k;
   if (c.he && typeof c.he === "object") for (k in c.he) heMap[lc(k)] = String(c.he[k]);
+  if (c.en && typeof c.en === "object") for (k in c.en) enMap[lc(k)] = String(c.en[k]);
   return {
     featured: arr(c.featured).map(lc),
     hide: arr(c.hide).map(lc),
     include: arr(c.include).map(lc),
     filters: arr(c.filters).filter(function(f){ return f && f.id; }),
     heMap: heMap,
+    enMap: enMap,
     extra: arr(c.extra).filter(function(x){ return x && x.title; }),
     contact: c.contact && typeof c.contact === "object" ? c.contact : {}
   };
@@ -460,10 +462,14 @@ function renderStatic(){
   else mail.hidden = true;
 }
 
+/* A tool's own credit line ("<App>, made with <tool>") says nothing about the project: never show it. */
+function ownText(d){ return typeof d === "string" && !/\bmade with touchless\b/i.test(d) ? d : ""; }
+
 function tile(r, feat){
   var heText = lang === "he" ? cfg.heMap[lc(r.name)] : null;
-  var desc = heText || r.description || "";
-  var tl = lang === "he" && (heText || !r.description) ? "he" : "en";   /* language of this one card */
+  var enText = cfg.enMap[lc(r.name)] || ownText(r.description);   /* projects.json "en" wins over GitHub's description */
+  var desc = heText || enText || "";
+  var tl = lang === "he" && (heText || !enText) ? "he" : "en";   /* language of this one card */
   var url = okUrl(r.html_url) ? r.html_url : "https://github.com/" + USER + "/" + encodeURIComponent(r.name);
   var inner = el("div", { "class": "tile-in", dir: tl === "he" ? "rtl" : "ltr", lang: tl });
   inner.append(el("h3", { "class": "d" }, el("a", { href: url, dir: "ltr", lang: "en", text: r.name })));
