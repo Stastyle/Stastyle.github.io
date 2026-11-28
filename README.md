@@ -16,3 +16,5 @@ redirects there.
 - Each card's text comes from `projects.json`: `he` for Hebrew and `en` for English.
   A repo with no `en` entry shows its GitHub description. A description that is only a
   build tool's credit line is never shown.
+- A card links to the project's live page when the repo has a Website set in its About
+  box, or when GitHub Pages is turned on for it. The Website field wins if both exist.
