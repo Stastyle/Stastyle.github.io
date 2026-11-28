@@ -11,5 +11,8 @@ redirects there.
 - The project grid is pulled from the GitHub API on every visit, so a new public
   repository shows up on its own. Forks, archived repos and empty placeholders are skipped.
 - `projects.json` holds the editable settings: which repos are featured or hidden,
-  Hebrew descriptions, the filter buttons (matched against repo topics), the contact
+  the descriptions, the filter buttons (matched against repo topics), the contact
   email, and `extra` for projects that are not on GitHub or live in private repos.
+- Each card's text comes from `projects.json`: `he` for Hebrew and `en` for English.
+  A repo with no `en` entry shows its GitHub description. A description that is only a
+  build tool's credit line is never shown.

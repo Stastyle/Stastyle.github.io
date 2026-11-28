@@ -1,5 +1,5 @@
 {
-  "_help": "featured = ריפוז שמוצגים ראשונים ובגדול. hide = ריפוז להסתיר. include = ריפוז להציג למרות שהם fork. he = תיאור בעברית לפי שם הריפו (בלי תיאור בעברית יוצג התיאור מ-GitHub). filters = כפתורי הסינון, לפי topics של הריפו. extra = פרויקטים שלא נמצאים ב-GitHub או שהריפו שלהם פרטי; דוגמה למבנה נמצאת ב-_extra_example.",
+  "_help": "featured = ריפוז שמוצגים ראשונים ובגדול. hide = ריפוז להסתיר. include = ריפוז להציג למרות שהם fork. he = תיאור בעברית לפי שם הריפו (בלי תיאור בעברית יוצג התיאור באנגלית). en = תיאור באנגלית לפי שם הריפו; גובר על התיאור מ-GitHub, ובלעדיו מוצג התיאור מ-GitHub. filters = כפתורי הסינון, לפי topics של הריפו. extra = פרויקטים שלא נמצאים ב-GitHub או שהריפו שלהם פרטי; דוגמה למבנה נמצאת ב-_extra_example.",
 
   "contact": {
     "email": "stas.meirovich@gmail.com"
@@ -27,6 +27,16 @@
   ],
 
   "he": {
+    "adsprout": "חוסם פרסומות ועוקבים לאנדרואיד בסגנון Pi-hole: סינון DNS מקומי על הטלפון, בלי רוט ובלי שרת.",
+    "package-tracker": "אפליקציית אנדרואיד שעוקבת אחרי חבילות לפי הודעות ה-SMS של חברות השילוח: מה מחכה לאיסוף ואיפה, עם תזכורות. הכול נשאר בטלפון.",
+    "chargescope": "אפליקציית אנדרואיד שמראה מה קורה בזמן שהטלפון נטען: הספק, זרם, מתח, טמפרטורה וצפי לסיום, כולל בדיקה לאבחון טעינה אלחוטית איטית.",
+    "soundcraft-app": "אולפן הקלטות רב-ערוצי לאנדרואיד: מקליטים, עורכים על ציר זמן שמסונכרן לקצב, מערבלים עם אקולייזר ומייצאים. הכול רץ על המכשיר.",
+    "touchless-whatsapp-transcriber": "אפליקציית אנדרואיד שהופכת הודעות קוליות מ-WhatsApp לטקסט, עם מודל Whisper בעברית שרץ על המכשיר.",
+    "AudioBridge": "לשמוע את המחשב באוזניות של הטלפון, או את הטלפון ברמקולים של המחשב. Windows ואנדרואיד, דרך ה-Wi-Fi, עם צימוד והצפנה.",
+    "IMU-mapper": "אפליקציית אנדרואיד שממפה מסלול הליכה בלי GPS, מחיישני התנועה והברומטר של הטלפון, ומציגה אותו בתלת-ממד. נבנתה למערות ולמקומות בלי קליטה.",
+    "fret-template-generator": "מחולל תבנית לחריצת סריגים להדפסה בתלת-ממד: מזינים אורך סקאלה ומספר סריגים ומורידים קובץ STL.",
+    "Fusion-Pattern-Formula": "תוסף ל-Fusion 360 שמשכפל אובייקטים לאורך כיוון או סביב ציר, כשנוסחה קובעת את המרחק או הזווית של כל עותק.",
+    "F360-sequential-bridging": "תוסף ל-Fusion 360 שמוסיף גישור מדורג לחור שמתחיל באוויר, כך שהוא מודפס בתלת-ממד נקי ובלי תמיכות.",
     "fusion-addins": "קטלוג התוספים שלי ל-Autodesk Fusion. מתעדכן לבד מכל ריפו שמתויג fusion-addin.",
     "f360-guitar-frets": "תוסף ל-Fusion 360 שבונה לוח סריגים (פרטבורד) מוכן לחיתוך מדיאלוג אחד: גוף מתחדד, חריצי סריגים במיקום מדויק, סקאלה רגילה או מולטי-סקייל.",
     "Fast-Zero": "אפליקציית PWA בעברית שעוזרת באיפוס רובה על מטרת 25 מ' תקנית: מצלמים את המקבץ ומקבלים הנחיות תיקון.",
@@ -38,14 +48,27 @@
     "ScanAlign": "מיישר קובצי סריקה תלת־ממדית (OBJ/PLY/STL) לצירי XYZ ולראשית, לייבוא נקי ל-CAD. אפליקציית Windows שנכתבה ב-WPF.",
     "ai-rtl": "תוסף Chrome שמיישר מימין לשמאל את ההודעות בצ'אטים של AI (Gemini, Claude, ChatGPT).",
     "openu-industrial-engineering-management-courses": "תרשים אינטראקטיבי של תלויות הקורסים בתואר בהנדסת תעשייה וניהול באוניברסיטה הפתוחה.",
-    "go-to-app": "אפליקציית מצפן פשוטה שמצביעה ליעדים שהגדרת, בלי שרת. נכתבה ב-Flutter לאנדרואיד ולווב במובייל.",
+    "go-to-app": "אפליקציית מצפן פשוטה שמצביעה ליעדים שהגדרת, בלי שרת. בשלב תכנון, ב-Flutter לאנדרואיד ולווב במובייל.",
     "yanai-p": "דף נחיתה בעברית לחברת כוח אדם מורשית בענף הבנייה.",
-    "Gifter": "Payback: ארנק חברתי למעקב אחרי הוצאות משותפות בין חברים ולסגירת החשבון ביניהם.",
+    "Gifter": "האתר של Payback, אפליקציה למעקב אחרי מתנות באירועים: כמה נתתם ולמי, וכמה קיבלתם באירועים שלכם.",
     "PDF-Data-Injector": "אפליקציית דסקטופ שממקמת נתוני אקסל על תבנית PDF בצורה חזותית ומפיקה את כל הקבצים המלאים בבת אחת.",
-    "PDF-Renamer": "שינוי שמות לכל קובצי ה-PDF בתיקייה בבת אחת.",
-    "GPS-home-direction": "קושחה למכשיר GPS שמצביע חזרה לנקודת בית שמורה.",
+    "PDF-Renamer": "שינוי שמות לקובצי PDF בתיקייה, אחד אחרי השני, עם תצוגה מקדימה של כל קובץ.",
+    "GPS-home-direction": "אב-טיפוס של מחוג שמצביע חזרה לנקודת הבית. שלב המצפן והסרוו עובד, וה-GPS עוד לא מומש.",
     "ATA-Auto-Tire-Airing-Remote": "שלט בלוטות' למערכת Auto Tire Airing: Arduino Pro Micro, מודול HC-05 ומסך OLED 128x32.",
     "Auto-Tire-Airing": "היחידה הראשית של מערכת לניפוח צמיגים אוטומטי לרכבי שטח: Arduino Pro Micro, קישור בלוטות' HC-05 ומסך OLED 128x64."
+  },
+
+  "en": {
+    "adsprout": "Pi-hole style ad and tracker blocker for Android - a local DNS filter that runs on the phone, no root and no server",
+    "package-tracker": "Android app that tracks parcels from courier SMS messages - what is waiting for pickup and where, with reminders. Everything stays on the phone (Hebrew)",
+    "chargescope": "Android charging monitor - net power into the battery, current, voltage, temperature and time to full, plus a test for slow wireless charging (Hebrew)",
+    "soundcraft-app": "Multitrack audio studio for Android - record, edit on a BPM-synced timeline, mix with a 10-band EQ and export, all on the device",
+    "touchless-whatsapp-transcriber": "Android app that turns WhatsApp voice notes into text - on-device Hebrew Whisper model, optional Gemini",
+    "IMU-mapper": "Android app that maps a walk without GPS, from the phone's IMU, barometer and optional ARCore, and shows the route in 3D - built for caves and other places with no signal",
+    "Fusion-Pattern-Formula": "Fusion 360 add-in that patterns objects along a direction or around an axis, with a formula deciding the distance or angle of every copy",
+    "F360-sequential-bridging": "Fusion 360 add-in that adds sequential bridging to a hole, so a hole above a pocket 3D prints cleanly without supports",
+    "Gifter": "Website of Payback, an Android app for keeping track of gift money at events - what you gave and what you received (Hebrew, RTL)",
+    "GPS-home-direction": "Arduino prototype of a needle that points back to a saved home location - the compass and servo stage works, GPS is still to come"
   },
 
   "extra": [],
